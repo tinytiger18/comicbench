@@ -26,3 +26,6 @@ expect:
     - 1680
     - 590
     - 1875
+evidence:
+  kind: negative_control
+  detail: guards against over-editing (untouched)

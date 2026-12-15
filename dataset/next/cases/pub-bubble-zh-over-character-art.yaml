@@ -18,3 +18,6 @@ expect:
     - 920
     - 1255
     - 1120
+evidence:
+  kind: negative_control
+  detail: guards against over-editing (intact)
