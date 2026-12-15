@@ -23,3 +23,6 @@ expect:
     - 125
     - 440
     - 165
+evidence:
+  kind: negative_control
+  detail: guards against over-editing (intact)

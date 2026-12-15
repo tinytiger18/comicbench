@@ -19,3 +19,6 @@ expect:
     - 370
     - 716
 policy: art_preserving_sfx
+evidence:
+  kind: negative_control
+  detail: guards against over-editing (untouched)

@@ -22,3 +22,6 @@ expect:
     - 1452
     - 1139
     - 1681
+evidence:
+  kind: negative_control
+  detail: guards against over-editing (together)
