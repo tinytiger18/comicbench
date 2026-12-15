@@ -76,7 +76,7 @@ def main():
         s = sc["summary"]
         name = html.escape(m.get("name", slug))
         ver = html.escape(m.get("version", ""))
-        cost = f"${m['mean_cost_usd']:.4f}/p" if "mean_cost_usd" in m else "—"
+        cost = f"From ${m['lowest_public_price_usd']:.4f}/p" if m.get("lowest_public_price_usd") is not None else "Self-hosted"
         lat = f"{m['mean_latency_s']:.1f}s" if "mean_latency_s" in m else "—"
         rows.append(
             f"<tr><td>#{rank}</td><td><b>{name}</b><div class=sub>{ver} · {html.escape(m.get('date',''))}</div></td>"

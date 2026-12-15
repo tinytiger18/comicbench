@@ -11,7 +11,6 @@
     "cpu_share_s": 12.1995,
     "llm": {
       "calls": 1,
-      "reported_usd": 0.0010872,
       "unpriced": 0,
       "retries": 0
     },

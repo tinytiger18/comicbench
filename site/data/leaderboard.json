@@ -28,7 +28,8 @@
         "pages_completed": 44,
         "mean_latency_s": 24.1,
         "p95_latency_s": 42.95,
-        "mean_cost_usd": 0.0016
+        "lowest_public_price_usd": 0.0085,
+        "pricing_note": "From $0.0085/page (Pro Yearly) · $0.010/page (Max Pack) · 3 free pages/day"
       },
       "summary": {
         "overall": {
